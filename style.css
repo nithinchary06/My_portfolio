@@ -15,3 +15,41 @@
 .project-status{border-top:1px solid #e4e2e6;padding-top:14px;font:9px 'DM Mono';letter-spacing:.7px;color:#6c776e}.project-status span{width:6px;height:6px}
 @media(max-width:850px){.project-featured{grid-template-columns:1fr}.project-featured .visual-window{min-height:300px;height:300px}}
 @media(max-width:520px){.rootx-dashboard{padding:14px;margin-top:25px}.rootx-flow{gap:4px;padding:20px 0}.rootx-node{padding:10px 7px;min-height:92px}.rootx-node strong{font-size:9px}.rootx-node span{font-size:7px}.rootx-node small{font-size:6px}.rootx-arrow{font-size:12px}.rootx-foot{font-size:6px}.project-featured .visual-window{padding:15px}}
+
+/* Editorial refinement: quieter layout, fewer template-like effects */
+:root{--ink:#171717;--muted:#656565;--purple:#4e5c52;--paper:#f8f8f5;background:#f8f8f5;color:#171717}
+body{background:#f8f8f5;color:#171717}.wrap{width:min(1120px,86%)}
+.nav{height:76px;border-color:#d7d7d1}.brand{letter-spacing:.02em}.brand-mark{border-radius:0;background:#171717;color:#fff;font-size:13px;letter-spacing:0}
+.nav-links{gap:28px}.nav-contact{border-radius:2px;border-color:#a9aaa3}
+.hero{min-height:590px;grid-template-columns:1.05fr .75fr;gap:9%;padding:72px 0}
+.hero h1{font-size:clamp(64px,8vw,104px);letter-spacing:-.075em;line-height:.95;margin:30px 0 22px}
+.hero h1 em,.about-grid h2 em,.skills-head h2 em,.work-heading h2 em,.contact-content h2 em{font-family:inherit;font-style:normal;color:inherit;font-weight:500;letter-spacing:inherit}
+.hero-lead{font-size:21px;max-width:470px;letter-spacing:-.025em}.hero-detail{max-width:430px;font-size:14px}
+.hero-art{height:440px;border-radius:0;background:#eeeee9}.art-grid,.art-ring,.art-sticker,.art-side-note{display:none}
+.portrait-frame{width:270px;height:350px;border:0;box-shadow:none;transform:none;background:#d8d8d2}
+.portrait-caption{background:#f8f8f5;padding:10px 12px}
+.intro-strip{background:#efefea;border-color:#deded8}.strip-inner{padding:18px 0}.strip-inner p{font:15px 'DM Sans',sans-serif;color:#343434}
+.section{padding:88px 0;border-color:#deded8}.about-grid{gap:12%;margin-top:46px}
+.about-grid h2,.skills-head h2,.work-heading h2,.contact-content h2{font-size:clamp(43px,5vw,62px);letter-spacing:-.065em}
+.education-card{border-color:#d7d7d1}.skills-section{background:#efefea;padding:88px 0}
+.skill-grid{gap:0;border-top:1px solid #d6d6cf;border-left:1px solid #d6d6cf}
+.skill-card{background:transparent;border:0;border-right:1px solid #d6d6cf;border-bottom:1px solid #d6d6cf;padding:22px;min-height:175px}
+.skill-card:hover{transform:none;border-color:#b7b7ae;background:#f7f7f2}
+.skill-tags span,.project-tags span{border-radius:2px;background:transparent;border-color:#d6d6cf;color:#555}
+.project-grid{gap:0 24px;align-items:stretch}
+.project-card{border:0;border-top:1px solid #cfcfc8;border-radius:0;background:transparent;overflow:visible;transition:none}
+.project-card:hover{transform:none;box-shadow:none}.project-card .visual-window{border-radius:0}
+.project-card-body{padding:20px 0 28px}.project-card h3{font-size:23px;letter-spacing:-.04em;font-weight:600}
+.project-card-body>p{font-size:13px;line-height:1.75;min-height:0;color:#555}.project-meta{letter-spacing:.55px}
+.project-tags{margin:14px 0 17px}.project-repo{border-top:1px solid #deded8}
+.project-featured{border-top:2px solid #171717}.project-featured .visual-window{border:0}
+.project-featured .project-card-body{padding:23px 0 30px}
+.project-status{border-top:1px solid #deded8;padding-top:12px;color:#666}
+.project-links{display:flex;gap:24px;flex-wrap:wrap}.project-links .project-repo{width:auto}
+.smartxerox-card{background:#f1f1eb;padding:0 22px}.smartxerox-card .project-card-body{padding:24px 0 27px}
+.contact-section{background:#efefea;padding:76px 0}.contact-content{margin-top:42px}.contact-content p{color:#555}
+.footer{border-top:1px solid #deded8}.footer .brand-mark{border-radius:0}
+.reveal,.reveal.visible{opacity:1;transform:none;transition:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr .8fr;gap:5%}.hero-art{height:390px}.portrait-frame{width:235px;height:315px}}
+@media(max-width:650px){.wrap{width:90%}.hero{grid-template-columns:1fr;padding:48px 0}.hero-art{height:360px;margin-top:16px}.portrait-frame{width:230px;height:300px}.project-grid{grid-template-columns:1fr}.project-featured{grid-template-columns:1fr}.smartxerox-card{padding:0 17px}.section,.skills-section{padding:68px 0}.nav-links{border-radius:0}.skill-grid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important}}
